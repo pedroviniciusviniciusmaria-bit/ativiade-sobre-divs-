@@ -1,0 +1,270 @@
+*{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #39007a56;
+    padding: 3%;
+    text-align: center;
+    color: white;
+    cursor: arrow;
+    border-radius: 20px;
+}
+nav{ /* BARRA DE NAVEGAÇÂO FIXADA NO TOPO */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgb(58, 10, 136);
+    padding: 1%;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(72, 7, 116, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+} 
+
+.logo-nav{
+    margin-left: auto;
+    margin-right: 60px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.links{ /* CONTATOS SOBRE E ETC... */
+    margin-left: 0;
+    margin-right: 6px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 15px;
+    left: 0;
+    padding: 10px;
+    font-family: arial, sans-serif;
+    border: 1px solid #ffffff;
+}
+.links:hover{ 
+    background-color: #ffc58f;
+    color: #000000;
+    transition: transform 0.3s;
+    animation: fadeIn 0.2s ease-in-out;
+    text-decoration: underline;
+    top: 0;
+    display: flex;
+    
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.links:active{
+    transition: transform 0.2s;
+    transform: scale(1.2);
+}
+body{ /* BACKGROUND DE IMAGEM DE CERVO */
+    background-image: url("img/image\ \(1\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+} .opacidade{
+    background-color: rgba(0, 0, 0, 0.267);
+    
+}
+.banner{ /* SEJA BEM VINDO */
+    padding: 3%;
+    color: rgb(255, 255, 255);
+    margin-left: 20%;
+    margin-right: 20%;
+    border-radius: 20px;
+    text-align: center;
+    transition:  0.3s;
+    font-size: 25px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+}
+    .banner h2{ /* animação de digitar do banner */
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap; 
+    border-right: 2px solid #000;
+    animation: digitar 1.5s steps(40, end) 1s both;
+}
+@keyframes digitar {
+  from { width: 0; }
+  to { 
+    width: 100%;
+    border-right-color: transparent;
+ }
+}
+
+@keyframes piscar {
+  50% { border-color: transparent; }
+}
+
+ hr{ /* LINHAS  */
+    border: 1px solid #fdfbff;
+    margin-left: 18%;
+    margin-right: 18%;
+}
+ .missao{ /* CAIXA DO TITLO MISSAO E VISAO */
+    border-radius: 20px;
+    padding: 1%;
+    margin-left: 30%;
+    margin-right: 30%;
+    text-align: center;
+    color: rgb(251, 251, 251);
+    font-size: 30px;
+    background-color: rgba(1, 1, 85, 0.11);
+    font-family: 'Montserrat', sans-serif;
+    
+}
+.conteudo{ /* CAIXA DO CONTEUDO */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: justify; 
+    gap: 2%
+} 
+.caixa{ /* CAIXA DOS TEXTOS DE MISSAO E VISAO */
+    background-color: #fdfbffd7;
+    color: #000000;
+    border: 4px solid #fdfbff;
+    border-radius: 20px;
+    width: 350px;
+    height: 100px;
+    display: flex;
+    text-align: justify;
+    justify-content: center;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-left: 2%;
+    padding-right: 4%;
+    transition: 0.3s;
+    font-family: lato, sans-serif;
+   
+}
+ .caixa:hover{
+    height: 110px;
+    color: #000000;
+    transition: transform 0.3s;
+}
+.patrocinadores{ /* TITULO DOS PATROCINADORES */
+    text-align:center;
+    color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.267);
+    padding: 1%;
+    justify-content: center;
+    width: 30%;
+    margin-left: 35%;
+    display: flex;
+    border-radius: 20px;
+   
+    
+}
+.patrocinadores p{
+     animation: piscar 2s infinite;
+}
+@keyframes piscar{
+    0%, 100% {
+        color: #ffffff;
+        opacity: 1;
+    }
+    60% {
+        color:#00eeff;
+        opacity: 1;
+    }
+}
+
+.senhores{
+    position: absolute;
+    color: #000000;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    top: 1230px;
+    gap: 100x;
+}
+.galeria{ /* CAIXA DAS IMAGENS  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    background-color: rgba(238, 238, 238, 0.986);
+    padding: 5%;
+} .imagem{  /* IMAGENS DOS PATROCINADORES */
+    margin-top: 8%;
+  
+    width: 310px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: 0.3s;
+
+} .imagem img:hover{
+    padding:0%;
+    transform: scale(1.1);
+    transition: transform 0.3s;
+    background-color: #fdfbff00;
+    border: 4px solid #fdfbff00;
+    box-shadow: 0 0 10px #000000;
+} 
+
+footer{ /* RODAPE E INFORMAÇÔES */
+    background-color: #080808;
+    color: #fff;
+    text-align: center;
+    padding: 8%;
+    
+} 
+.redesociais{ /* LOGO DAS REDES SOCIAIS */
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    margin-left: -3%;
+    border-radius: 50%;
+} .redesociais img{
+     
+    border-radius: 45%;
+    transition: transform 0.3s;
+
+} .redesociais img:hover{
+    transform: scale(1.2);
+    transition: transform 0.3s;
+    box-shadow: 0 0 10px #ffffff71;
+} .inforodape {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.inforodape span { /* INFORMAÇÕES DO RODAPÉ DUVIDAS E ETC... */
+    display: block;
+} 
+.footer-link {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+    padding: 1%;
+    border-radius: 5px;
+}
+.footer-link:hover{
+    padding: 1%;
+    background-color: #303030fd;
+    text-decoration: underline;
+    cursor: pointer;    
+
+} 
+   
+
+
+
